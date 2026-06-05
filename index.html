@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>SEO local para restaurantes: cómo atraer clientes cercanos desde Google</title>
+  <meta name="description" content="Guía completa sobre SEO local para restaurantes: Google Maps, reseñas, carta online, búsquedas cercanas, reservas y captación de clientes desde Google." />
+
+  <style>
+    :root {
+      --main: #12372a;
+      --green: #2d6a4f;
+      --olive: #52796f;
+      --sand: #f8f1e5;
+      --cream: #fffaf2;
+      --white: #ffffff;
+      --orange: #c47f2c;
+      --text: #26312d;
+      --muted: #6c7772;
+      --line: #e8ddcb;
+      --shadow: rgba(18, 55, 42, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(196,127,44,0.15), transparent 32%),
+        linear-gradient(180deg, #fffaf2 0%, #ffffff 48%, #f8f1e5 100%);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .site {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 38px 18px 80px;
+    }
+
+    .hero {
+      background: var(--main);
+      color: var(--white);
+      border-radius: 38px;
+      padding: 64px 54px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 28px 76px var(--shadow);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      right: -150px;
+      top: -140px;
+      border-radius: 50%;
+      background: rgba(196,127,44,0.28);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 260px;
+      height: 260px;
+      left: -100px;
+      bottom: -110px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 920px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: rgba(255,255,255,0.13);
+      border: 1px solid rgba(255,255,255,0.24);
+      padding: 9px 18px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 24px;
+    }
+
+    h1 {
+      font-size: 52px;
+      line-height: 1.07;
+      letter-spacing: -0.045em;
+      margin: 0 0 24px;
+    }
+
+    .hero p {
+      font-size: 21px;
+      color: #fff4dc;
+      max-width: 780px;
+      margin: 0;
+    }
+
+    .article {
+      margin-top: 38px;
+      background: var(--white);
+      border-radius: 34px;
+      padding: 56px;
+      box-shadow: 0 22px 62px rgba(15, 23, 42, 0.08);
+    }
+
+    .intro {
+      background: linear-gradient(135deg, var(--cream), #ffffff);
+      border: 1px solid var(--line);
+      border-left: 7px solid var(--orange);
+      border-radius: 26px;
+      padding: 32px;
+      margin-bottom: 46px;
+    }
+
+    .intro p {
+      margin: 0;
+      font-size: 19px;
+    }
+
+    h2 {
+      color: var(--main);
+      font-size: 35px;
+      line-height: 1.22;
+      letter-spacing: -0.03em;
+      margin: 54px 0 18px;
+    }
+
+    h3 {
+      color: var(--green);
+      font-size: 24px;
+      margin: 34px 0 12px;
+    }
+
+    p {
+      font-size: 18px;
+      margin: 0 0 22px;
+    }
+
+    a {
+      color: var(--green);
+      font-weight: 900;
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 4px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 34px 0;
+    }
+
+    .box {
+      background: #fbf7ef;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 25px;
+    }
+
+    .box span {
+      display: inline-flex;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 14px;
+      background: var(--main);
+      color: var(--white);
+      font-weight: 900;
+      margin-bottom: 15px;
+    }
+
+    .box h3 {
+      margin-top: 0;
+      color: var(--main);
+      font-size: 20px;
+    }
+
+    .box p {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 0;
+    }
+
+    .quote {
+      background: linear-gradient(135deg, var(--main), var(--green));
+      color: var(--white);
+      border-radius: 30px;
+      padding: 40px;
+      margin: 46px 0;
+      font-size: 24px;
+      line-height: 1.5;
+      font-weight: 800;
+      box-shadow: 0 18px 48px rgba(18,55,42,0.24);
+    }
+
+    .note {
+      background: #f9f6ee;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 30px;
+      margin: 36px 0;
+    }
+
+    .note strong {
+      color: var(--main);
+    }
+
+    ul {
+      padding-left: 26px;
+      margin: 0 0 30px;
+    }
+
+    li {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .timeline {
+      counter-reset: item;
+      margin: 36px 0;
+    }
+
+    .timeline-item {
+      counter-increment: item;
+      display: grid;
+      grid-template-columns: 74px 1fr;
+      gap: 22px;
+      background: #fbf7ef;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+
+    .timeline-item::before {
+      content: counter(item);
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--orange), var(--green));
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .timeline-item h3 {
+      margin-top: 0;
+      color: var(--main);
+    }
+
+    .timeline-item p {
+      margin-bottom: 0;
+    }
+
+    .table-area {
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      margin: 36px 0;
+    }
+
+    table {
+      width: 100%;
+      min-width: 780px;
+      border-collapse: collapse;
+      background: var(--white);
+    }
+
+    th, td {
+      padding: 18px;
+      text-align: left;
+      border-bottom: 1px solid #eee2cf;
+      font-size: 16.5px;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--sand);
+      color: var(--main);
+      font-weight: 900;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    .cta {
+      margin-top: 56px;
+      padding: 44px;
+      border-radius: 32px;
+      background: linear-gradient(135deg, #12372a 0%, #2d6a4f 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      right: -120px;
+      bottom: -120px;
+      border-radius: 50%;
+      background: rgba(196,127,44,0.28);
+    }
+
+    .cta h2 {
+      color: var(--white);
+      margin-top: 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cta p {
+      color: #fff4dc;
+      max-width: 850px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .pill {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 13px 22px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.14);
+      border: 1px solid rgba(255,255,255,0.25);
+      font-weight: 900;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (max-width: 980px) {
+      .hero {
+        padding: 44px 30px;
+      }
+
+      h1 {
+        font-size: 39px;
+      }
+
+      .article {
+        padding: 36px 24px;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 33px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+      }
+
+      h2 {
+        font-size: 29px;
+      }
+
+      p, li {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="site">
+
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="eyebrow">Restaurantes, reservas y Google Maps</span>
+        <h1>La batalla por llenar mesas empieza mucho antes de que el cliente entre por la puerta</h1>
+        <p>
+          Hoy un restaurante se elige desde el móvil: en Google, en Maps, en las reseñas, en las fotos de platos y en la facilidad para reservar. La visibilidad local decide qué locales entran en la comparación y cuáles quedan fuera.
+        </p>
+      </div>
+    </section>
+
+    <article class="article">
+
+      <div class="intro">
+        <p>
+          Para un restaurante, aparecer en Google no es solo una cuestión de imagen: puede significar más reservas, más llamadas, más rutas hacia el local y más clientes nuevos. Una estrategia de <a href="https://www.roiting.com/blog/seo-restaurantes/">SEO local para restaurantes</a> permite conectar la intención inmediata de búsqueda con la experiencia gastronómica que ofrece el negocio, reforzando su presencia en la zona donde realmente compite.
+        </p>
+      </div>
+
+      <p>
+        El cliente de restauración suele decidir rápido. A veces busca un sitio para comer durante la jornada laboral. Otras veces quiere reservar una cena para el fin de semana. También puede estar caminando por una zona nueva y consultar en el móvil qué opciones tiene cerca. En todos esos casos, Google actúa como recomendador, escaparate y filtro de confianza.
+      </p>
+
+      <p>
+        La pregunta no es si un restaurante necesita estar en internet. La pregunta es si aparece en las búsquedas correctas, con una ficha atractiva, una reputación sólida y una experiencia digital que facilite la reserva. Porque un restaurante puede tener una cocina excelente y aun así perder clientes frente a otro local mejor presentado en Google.
+      </p>
+
+      <h2>El restaurante compite en una zona, no en todo internet</h2>
+
+      <p>
+        Una de las grandes diferencias del SEO local es que no busca visibilidad genérica. Busca presencia en un área concreta. Para un restaurante, lo importante no es atraer cualquier tráfico, sino aparecer ante personas que están cerca, que van a desplazarse a la zona o que buscan una experiencia gastronómica específica en esa ciudad o barrio.
+      </p>
+
+      <p>
+        Por eso, la estrategia debe trabajar la relación entre ubicación, tipo de cocina, propuesta de valor y comportamiento del cliente. No es lo mismo posicionar una arrocería en zona turística que un restaurante de menú diario cerca de oficinas, una hamburguesería con delivery o un restaurante para celebraciones familiares.
+      </p>
+
+      <div class="grid">
+        <div class="box">
+          <span>1</span>
+          <h3>Proximidad</h3>
+          <p>El usuario busca opciones cercanas, accesibles y bien ubicadas.</p>
+        </div>
+
+        <div class="box">
+          <span>2</span>
+          <h3>Especialidad</h3>
+          <p>El tipo de cocina ayuda a destacar frente a restaurantes genéricos.</p>
+        </div>
+
+        <div class="box">
+          <span>3</span>
+          <h3>Reputación</h3>
+          <p>Las reseñas y fotos influyen directamente en la elección.</p>
+        </div>
+
+        <div class="box">
+          <span>4</span>
+          <h3>Conversión</h3>
+          <p>La reserva, llamada o ruta deben estar a un clic desde móvil.</p>
+        </div>
+      </div>
+
+      <h2>Google Maps es el comedor digital del restaurante</h2>
+
+      <p>
+        Muchos clientes no empiezan entrando en la web del restaurante. Empiezan en Google Maps. Ven varios resultados, filtran por distancia, miran estrellas, revisan fotografías y leen las opiniones más recientes. Si algo no convence, pasan al siguiente.
+      </p>
+
+      <p>
+        Esto convierte la ficha de Google Business Profile en una pieza fundamental. No basta con tenerla creada. Debe estar trabajada como si fuera una landing page local. Cada dato debe ayudar a que el cliente tome una decisión.
+      </p>
+
+      <h3>Datos que no pueden fallar en la ficha</h3>
+
+      <ul>
+        <li>Nombre del restaurante correctamente escrito.</li>
+        <li>Categoría principal ajustada al tipo de cocina o negocio.</li>
+        <li>Dirección exacta y coherente con la web.</li>
+        <li>Horario actualizado, incluyendo festivos y vacaciones.</li>
+        <li>Teléfono funcional y clicable desde móvil.</li>
+        <li>Enlace directo a la carta o reservas.</li>
+        <li>Fotos recientes de platos, local, terraza y ambiente.</li>
+        <li>Servicios relevantes como recogida, entrega, terraza o reservas.</li>
+      </ul>
+
+      <div class="note">
+        <p>
+          <strong>Una ficha desactualizada puede costar clientes.</strong> Si el horario no es correcto, la carta no se ve bien o las fotos no representan la experiencia actual, el usuario puede elegir otro restaurante aunque la cocina sea peor.
+        </p>
+      </div>
+
+      <h2>Las fotos venden antes que el texto</h2>
+
+      <p>
+        En restauración, la parte visual pesa muchísimo. Una foto de baja calidad puede hacer que un plato parezca menos atractivo. Una imagen real, bien iluminada y actual puede despertar deseo inmediato. Google lo sabe, y los usuarios también.
+      </p>
+
+      <p>
+        El restaurante debería tener una estrategia mínima de imágenes. No hace falta convertir cada plato en una sesión editorial, pero sí mostrar el producto con honestidad y atractivo. Platos principales, ambiente del local, terraza, barra, equipo y detalles del espacio pueden reforzar la confianza.
+      </p>
+
+      <p>
+        También conviene evitar depender únicamente de fotos subidas por clientes. Las imágenes generadas por usuarios son útiles, pero la marca debe controlar parte de su presentación. Un perfil con fotos reales, recientes y bien seleccionadas transmite más cuidado.
+      </p>
+
+      <h2>Las reseñas no solo valoran la comida: explican la experiencia</h2>
+
+      <p>
+        Un cliente no lee reseñas únicamente para saber si la comida está buena. Quiere entender cómo es la experiencia completa: el trato, los tiempos de espera, el ambiente, la limpieza, la relación calidad-precio, la facilidad para reservar y si el restaurante cumple lo que promete.
+      </p>
+
+      <p>
+        Por eso, una estrategia local debe incluir gestión activa de reseñas. No se trata de contestar con frases automáticas. Se trata de agradecer, resolver, mostrar cercanía y reforzar los elementos diferenciales del restaurante.
+      </p>
+
+      <div class="quote">
+        En restauración, una buena reseña reciente puede tener más impacto que una campaña publicitaria: aparece justo cuando el cliente está decidiendo.
+      </div>
+
+      <h3>Qué reseñas ayudan más a convertir</h3>
+
+      <ul>
+        <li>Opiniones que mencionan platos concretos.</li>
+        <li>Comentarios sobre el servicio y la atención.</li>
+        <li>Valoraciones del ambiente y la limpieza.</li>
+        <li>Experiencias de cenas, comidas de grupo o celebraciones.</li>
+        <li>Reseñas recientes que demuestran actividad actual.</li>
+        <li>Comentarios que destacan la ubicación o facilidad de acceso.</li>
+      </ul>
+
+      <h2>La carta debe ser visible, rápida y rastreable</h2>
+
+      <p>
+        Muchos restaurantes siguen mostrando la carta solo en PDF o imagen. Esto puede ser cómodo para subirla, pero no siempre es lo mejor para SEO ni para el usuario. Un PDF pesado, difícil de ampliar o sin buena lectura móvil puede frenar reservas.
+      </p>
+
+      <p>
+        Lo ideal es que los platos principales, categorías y especialidades estén también en formato HTML. Así Google puede entender mejor la oferta gastronómica y el usuario puede consultar la información sin descargar nada.
+      </p>
+
+      <p>
+        Una carta online bien planteada puede posicionar por búsquedas relacionadas con platos, tipo de cocina, menús, opciones vegetarianas, terraza, comida para llevar o especialidades de temporada.
+      </p>
+
+      <h2>La web debe responder a decisiones rápidas</h2>
+
+      <p>
+        Cuando un usuario entra en la web de un restaurante, normalmente busca información muy concreta. Quiere saber si el local encaja con su plan. Por eso, la página no debe esconder lo importante detrás de diseños complicados.
+      </p>
+
+      <h3>Información que debe estar muy visible</h3>
+
+      <ul>
+        <li>Tipo de cocina.</li>
+        <li>Ubicación.</li>
+        <li>Horario.</li>
+        <li>Carta.</li>
+        <li>Teléfono.</li>
+        <li>Botón de reserva.</li>
+        <li>Opciones para grupos.</li>
+        <li>Disponibilidad de terraza.</li>
+        <li>Comida para llevar o delivery, si existe.</li>
+        <li>Fotos reales del local y platos destacados.</li>
+      </ul>
+
+      <p>
+        Una web bonita pero confusa puede perder clientes. Una web clara, rápida y orientada a la acción puede convertir búsquedas en reservas. En restauración, la simplicidad bien ejecutada suele ganar.
+      </p>
+
+      <h2>Las búsquedas locales más rentables no siempre son las más obvias</h2>
+
+      <p>
+        Muchos restaurantes quieren posicionar por términos muy amplios como “restaurante en Madrid” o “restaurante en Valencia”. Aunque estas búsquedas pueden tener volumen, también suelen ser muy competidas. A menudo, las oportunidades reales están en búsquedas más concretas.
+      </p>
+
+      <p>
+        Por ejemplo, búsquedas como “restaurante con terraza en el centro”, “menú del día cerca de oficinas”, “restaurante para grupos”, “cena romántica”, “comida casera para llevar” o “arrocería cerca de la playa” pueden tener una intención mucho más clara.
+      </p>
+
+      <div class="table-area">
+        <table>
+          <thead>
+            <tr>
+              <th>Tipo de búsqueda</th>
+              <th>Ejemplo de intención</th>
+              <th>Cómo aprovecharla</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ubicación + tipo de cocina</td>
+              <td>El usuario quiere un restaurante concreto en una zona determinada.</td>
+              <td>Optimizar home, ficha y contenidos con barrio, ciudad y especialidad gastronómica.</td>
+            </tr>
+            <tr>
+              <td>Ocasión de consumo</td>
+              <td>Busca una comida de grupo, una cena especial o una celebración.</td>
+              <td>Crear bloques o páginas sobre reservas para grupos, eventos y menús especiales.</td>
+            </tr>
+            <tr>
+              <td>Servicios concretos</td>
+              <td>Quiere terraza, comida para llevar, menú del día o delivery.</td>
+              <td>Hacer visibles esos servicios en web, ficha, publicaciones y fotografías.</td>
+            </tr>
+            <tr>
+              <td>Platos o especialidades</td>
+              <td>Busca una experiencia concreta, como paella, sushi, tapas o hamburguesas.</td>
+              <td>Trabajar la carta en HTML y crear secciones para platos estrella.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>El contenido local puede reforzar la marca del restaurante</h2>
+
+      <p>
+        Un restaurante no necesita publicar artículos de forma masiva, pero sí puede aprovechar el contenido local para reforzar su presencia. La clave está en conectar la propuesta gastronómica con momentos, zonas y planes reales.
+      </p>
+
+      <p>
+        Un restaurante situado en una zona turística puede hablar de planes para comer después de visitar determinados lugares. Un local cerca de oficinas puede trabajar contenidos sobre menú diario o comidas de empresa. Un restaurante familiar puede reforzar búsquedas relacionadas con celebraciones, cumpleaños o reuniones.
+      </p>
+
+      <h3>Ideas de contenido con intención local</h3>
+
+      <ul>
+        <li>Dónde comer bien cerca de una zona concreta.</li>
+        <li>Cómo elegir restaurante para una comida de empresa.</li>
+        <li>Ventajas de reservar directamente con el restaurante.</li>
+        <li>Planes gastronómicos para el fin de semana.</li>
+        <li>Qué platos de temporada probar en el restaurante.</li>
+        <li>Opciones para grupos, familias o celebraciones.</li>
+        <li>Guías sobre el tipo de cocina que ofrece el local.</li>
+      </ul>
+
+      <p>
+        Este contenido debe ser útil, pero también debe estar conectado con reservas, carta, ubicación y propuesta de valor. El objetivo no es atraer curiosos sin intención, sino usuarios que puedan terminar visitando el restaurante.
+      </p>
+
+      <h2>Los datos estructurados ayudan a Google a entender el negocio</h2>
+
+      <p>
+        El marcado schema puede ayudar a ordenar información clave sobre el restaurante: nombre, dirección, teléfono, horario, tipo de cocina, menú, reseñas válidas, preguntas frecuentes y ruta de navegación.
+      </p>
+
+      <p>
+        No es una solución mágica, pero sí una ayuda técnica importante. Google entiende mejor la entidad, los servicios, la ubicación y los datos esenciales. Además, reduce ambigüedades cuando la información está bien alineada entre web y ficha.
+      </p>
+
+      <h2>Proceso para mejorar la presencia local de un restaurante</h2>
+
+      <p>
+        La mejora local debe hacerse con método. No se trata de tocar la ficha un día y olvidarse. Hay que revisar, optimizar, publicar, medir y ajustar.
+      </p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div>
+            <h3>Revisar la situación actual</h3>
+            <p>Analizar ficha de Google, web, reseñas, fotos, búsquedas actuales, competencia local y métricas de reservas o llamadas.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div>
+            <h3>Definir búsquedas prioritarias</h3>
+            <p>Separar búsquedas por ubicación, tipo de cocina, servicios, ocasiones de consumo y platos estrella.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div>
+            <h3>Optimizar ficha y web</h3>
+            <p>Actualizar datos, subir fotos reales, mejorar la carta, añadir botones de reserva y reforzar la propuesta local.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div>
+            <h3>Activar reputación y contenido</h3>
+            <p>Solicitar reseñas de forma natural, responder opiniones y crear contenido útil relacionado con la zona y la experiencia gastronómica.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div>
+            <h3>Medir acciones reales</h3>
+            <p>Controlar llamadas, rutas, reservas, clics a la carta, visitas desde Google Maps y evolución en búsquedas locales.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Qué métricas importan de verdad</h2>
+
+      <p>
+        En SEO local para restauración, las posiciones importan, pero las acciones importan más. Un restaurante debe saber si su visibilidad está generando clientes reales o solo impresiones.
+      </p>
+
+      <ul>
+        <li>Llamadas desde Google Business Profile.</li>
+        <li>Clics en cómo llegar.</li>
+        <li>Reservas desde la web.</li>
+        <li>Visitas a la carta online.</li>
+        <li>Clics en teléfono desde móvil.</li>
+        <li>Crecimiento de reseñas.</li>
+        <li>Consultas por tipo de cocina.</li>
+        <li>Búsquedas por barrio o ciudad.</li>
+        <li>Posición en Google Maps para búsquedas importantes.</li>
+        <li>Tráfico orgánico hacia páginas de reserva o carta.</li>
+      </ul>
+
+      <p>
+        Una estrategia local debe conectar visibilidad con decisiones. Si muchas personas ven la ficha pero pocas llaman, puede haber un problema de reseñas, fotos, categoría o propuesta. Si la web recibe visitas pero no hay reservas, quizá falla la experiencia móvil o la llamada a la acción.
+      </p>
+
+      <h2>Conclusión: el cliente no siempre elige el mejor restaurante, sino el que mejor aparece y convence</h2>
+
+      <p>
+        La calidad gastronómica es imprescindible, pero no siempre basta para ganar clientes nuevos. Muchas decisiones se toman en Google antes de probar el primer plato. Por eso, el restaurante necesita una presencia local fuerte, coherente y orientada a la acción.
+      </p>
+
+      <p>
+        La ficha de Google, las reseñas, la carta online, las fotos, la web, el contenido local y la medición forman parte del mismo sistema. Cuando todo está trabajado, el restaurante deja de depender solo del paso por la calle o de las recomendaciones y empieza a captar demanda activa.
+      </p>
+
+      <p>
+        El objetivo final no es estar en internet. Es aparecer cuando alguien tiene hambre, busca una opción cercana y está dispuesto a elegir. Ahí es donde la visibilidad local se convierte en reservas, rutas, llamadas y mesas ocupadas.
+      </p>
+
+      <section class="cta">
+        <h2>La oportunidad está en aparecer en el momento exacto de la decisión</h2>
+        <p>
+          Cada búsqueda local puede convertirse en una mesa ocupada si el restaurante aparece bien, transmite confianza y facilita la reserva. La visibilidad gastronómica se construye con datos, reputación, contenido y una experiencia digital clara.
+        </p>
+        <span class="pill">Presencia local orientada a reservas reales</span>
+      </section>
+
+    </article>
+
+  </main>
+
+</body>
+</html>
